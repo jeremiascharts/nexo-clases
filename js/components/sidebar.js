@@ -10,8 +10,9 @@ export class Sidebar {
     this.container = document.getElementById(containerId);
     this.storageKey = 'nexo_sidebar_expanded';
     this.expanded = this.readExpandedPreference();
+    this.rendered = false;
     store.subscribe((state, change) => {
-      if (change === 'navigation') this.render(state);
+      if (change === 'navigation') this.updateActive(state);
     });
     this.render(store.getState());
   }
@@ -25,10 +26,33 @@ export class Sidebar {
   setExpanded(expanded) {
     this.expanded = expanded;
     localStorage.setItem(this.storageKey, String(expanded));
-    this.render(store.getState());
+    this.applySidebarState();
+  }
+
+  applySidebarState() {
+    this.container.classList.toggle('sidebar-expanded', this.expanded);
+    this.container.classList.toggle('sidebar-compact', !this.expanded);
+    const btn = this.container.querySelector('.sidebar-toggle');
+    if (btn) {
+      btn.setAttribute('aria-expanded', String(this.expanded));
+      btn.setAttribute('aria-label', this.expanded ? 'Contraer menú lateral' : 'Expandir menú lateral');
+    }
+  }
+
+  updateActive(state) {
+    this.container.querySelectorAll('.nav-item').forEach(link => {
+      const page = link.getAttribute('data-page');
+      const isActive = state.activePage === page;
+      link.classList.toggle('active', isActive);
+      if (isActive) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
   }
 
   render(state) {
+    if (this.rendered) { this.updateActive(state); return; }
+    this.rendered = true;
+
     const navItems = [
       { id: 'estado-actual', label: 'Estado Actual', icon: 'spark' },
       { id: 'hoy', label: 'Hoy', icon: 'today' },
@@ -53,10 +77,6 @@ export class Sidebar {
       `;
     }).join('');
 
-    const sidebarState = this.expanded ? 'sidebar-expanded' : 'sidebar-compact';
-    this.container.classList.toggle('sidebar-expanded', this.expanded);
-    this.container.classList.toggle('sidebar-compact', !this.expanded);
-
     this.container.innerHTML = `
       <div class="sidebar-header">
         <button type="button" class="sidebar-toggle" aria-label="${this.expanded ? 'Contraer menú lateral' : 'Expandir menú lateral'}" aria-expanded="${this.expanded}">
@@ -67,7 +87,7 @@ export class Sidebar {
           <span>NEXO</span>
         </div>
       </div>
-      <nav class="sidebar-nav ${sidebarState}">
+      <nav class="sidebar-nav">
         ${navHtml}
       </nav>
       <div class="sidebar-footer">
@@ -75,11 +95,12 @@ export class Sidebar {
       </div>
     `;
 
+    this.applySidebarState();
+
     this.container.querySelector('.sidebar-toggle')?.addEventListener('click', () => {
       this.setExpanded(!this.expanded);
     });
 
-    // Hook click listeners
     this.container.querySelectorAll('.nav-item').forEach(link => {
       link.onclick = (e) => {
         e.preventDefault();
@@ -91,3 +112,4 @@ export class Sidebar {
   }
 }
 export default Sidebar;
+
