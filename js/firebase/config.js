@@ -11,7 +11,11 @@ import {
   terminate
 } from 'https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js';
 
-const productionAuthDomains = new Set(['nexo-clases.web.app', 'nexo-clases.firebaseapp.com']);
+const productionAuthDomains = new Set([
+  'nexo-clases.web.app',
+  'nexo-clases.firebaseapp.com',
+  'nexo-clases.vercel.app'
+]);
 const firebaseConfig = {
   apiKey: "AIzaSyCEBW9w1C75E-k4fc0budD_zJcWjWlaEnA",
   authDomain: productionAuthDomains.has(location.hostname) ? location.hostname : "nexo-clases.firebaseapp.com",

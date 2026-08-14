@@ -12,7 +12,7 @@ window.store = store;
 // Register Service Worker for PWA
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js?v=20')
+    navigator.serviceWorker.register('/sw.js?v=21')
       .then(reg => console.log('[PWA] Service Worker registered successfully', reg.scope))
       .catch(err => console.warn('[PWA] Service Worker registration failed', err));
   });

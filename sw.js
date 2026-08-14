@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nexo-cache-v20';
+const CACHE_NAME = 'nexo-cache-v21';
 const ASSETS = [
   '/',
   '/index.html',
@@ -74,6 +74,8 @@ function isCodeRequest(request) {
 
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
+  const requestUrl = new URL(event.request.url);
+  if (requestUrl.pathname.startsWith('/__/auth/') || requestUrl.pathname.startsWith('/__/firebase/')) return;
 
   if (event.request.mode === 'navigate') {
     event.respondWith(updateCache(event.request).catch(() => caches.match('/index.html')));

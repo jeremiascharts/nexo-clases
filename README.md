@@ -27,5 +27,3 @@ Si se usa redirect con `authDomain` `nexo-clases.firebaseapp.com`, la URI OAuth 
 ```text
 https://nexo-clases.firebaseapp.com/__/auth/handler
 ```
-
-No se debe desplegar nada en JSCharts desde este repo.
