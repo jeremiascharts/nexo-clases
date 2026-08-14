@@ -8,9 +8,23 @@ import { Icon } from './ui-elements.js';
 export class Sidebar {
   constructor(containerId) {
     this.container = document.getElementById(containerId);
+    this.storageKey = 'nexo_sidebar_expanded';
+    this.expanded = this.readExpandedPreference();
     store.subscribe((state, change) => {
       if (change === 'navigation') this.render(state);
     });
+    this.render(store.getState());
+  }
+
+  readExpandedPreference() {
+    const stored = localStorage.getItem(this.storageKey);
+    if (stored) return stored === 'true';
+    return window.matchMedia('(min-width: 1100px)').matches;
+  }
+
+  setExpanded(expanded) {
+    this.expanded = expanded;
+    localStorage.setItem(this.storageKey, String(expanded));
     this.render(store.getState());
   }
 
@@ -39,20 +53,31 @@ export class Sidebar {
       `;
     }).join('');
 
+    const sidebarState = this.expanded ? 'sidebar-expanded' : 'sidebar-compact';
+    this.container.classList.toggle('sidebar-expanded', this.expanded);
+    this.container.classList.toggle('sidebar-compact', !this.expanded);
+
     this.container.innerHTML = `
       <div class="sidebar-header">
+        <button type="button" class="sidebar-toggle" aria-label="${this.expanded ? 'Contraer menú lateral' : 'Expandir menú lateral'}" aria-expanded="${this.expanded}">
+          ${Icon('menu')}
+        </button>
         <div class="sidebar-logo">
           <div class="logo-dot"></div>
           <span>NEXO</span>
         </div>
       </div>
-      <nav class="sidebar-nav">
+      <nav class="sidebar-nav ${sidebarState}">
         ${navHtml}
       </nav>
       <div class="sidebar-footer">
         <p class="caption-meta">NEXO v1.0.0 · Local</p>
       </div>
     `;
+
+    this.container.querySelector('.sidebar-toggle')?.addEventListener('click', () => {
+      this.setExpanded(!this.expanded);
+    });
 
     // Hook click listeners
     this.container.querySelectorAll('.nav-item').forEach(link => {
