@@ -462,6 +462,19 @@ class Store {
     return true;
   }
 
+  closeClase(classId) {
+    const clase = this.state.clases.find(item => item.id === classId);
+    if (!clase) return false;
+    const rawContent = (clase.content || '').replace(/<[^>]*>/g, '').trim();
+    if (!rawContent || rawContent === 'Comienza a escribir apuntes de esta sesión...') {
+      this.saveClassContent(classId, '<p>Sesión de clase finalizada.</p>');
+    }
+    const mat = this.state.materias.find(m => m.id === clase.materiaId);
+    this.logActivity(`Cerró clase: ${clase.title || mat?.nombre || 'Clase'}`, clase.materiaId, clase.id);
+    this.openClassList(clase.materiaId);
+    return true;
+  }
+
   deleteClase(id) {
     const clase = this.state.clases.find(c => c.id === id);
     this.state.clases = this.state.clases.filter(c => c.id !== id);

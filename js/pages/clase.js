@@ -176,6 +176,15 @@ export function render() {
     }
   });
 
+  window.closeActiveClass = () => {
+    const obsArea = document.getElementById('clase-observations-area');
+    if (obsArea) {
+      store.saveClassObservations(classId, obsArea.value.trim());
+    }
+    store.closeClase(classId);
+    store.addToast('Clase cerrada y registrada en bitácora', 'success');
+  };
+
   const classConcepts = state.conceptos.filter(c => c.clase === classId);
   const stateColorMap = {
     descubierto: 'indigo',
@@ -219,12 +228,15 @@ export function render() {
   return `<div class="page-shell page-shell-workspace class-session-shell">
     <header class="class-session-context">
       <div class="class-session-identity"><span class="label-caps">${escapeHtml(classStatus(activeClass))}</span><h1 class="title-1">${escapeHtml(materia.nombre)}</h1>${activeClass.title && activeClass.title !== materia.nombre ? `<strong class="class-session-title">${escapeHtml(activeClass.title)}</strong>` : ''}<span class="body-standard">${escapeHtml(formattedDate(activeClass.date))}${time ? ` · ${escapeHtml(time)}` : ''}</span><span class="caption-meta">Prof. ${escapeHtml(professor)}</span></div>
-      <button type="button" class="btn btn-ghost btn-small" onclick="store.openClassList('${escapeHtml(materia.id)}')">Cambiar clase</button>
+      <div class="class-header-actions">
+        <button type="button" class="btn btn-primary btn-small" onclick="closeActiveClass()">✓ Cerrar clase</button>
+        <button type="button" class="btn btn-ghost btn-small" onclick="store.openClassList('${escapeHtml(materia.id)}')">Cambiar clase</button>
+      </div>
     </header>
     <div id="class-editor-mount"></div>
-    <div class="class-context-actions"><button type="button" class="btn btn-secondary" onclick="createConceptFromClass()">Crear concepto</button><button type="button" class="btn btn-secondary" onclick="createThreadFromClass()">Abrir hilo</button><button type="button" class="btn btn-ghost" onclick="editActiveClassProfessor()">Cambiar docente</button></div>
+    <div class="class-context-actions"><button type="button" class="btn btn-primary" onclick="closeActiveClass()">✓ Cerrar clase</button><button type="button" class="btn btn-secondary" onclick="createConceptFromClass()">Crear concepto</button><button type="button" class="btn btn-secondary" onclick="createThreadFromClass()">Abrir hilo</button><button type="button" class="btn btn-ghost" onclick="editActiveClassProfessor()">Cambiar docente</button></div>
     ${conceptsSectionHtml}
     <div class="field-stack class-observations"><label class="form-label" for="clase-observations-area">Observaciones de continuidad</label><textarea id="clase-observations-area" class="input-field" placeholder="Pendientes o enlaces para la próxima clase...">${escapeHtml(activeClass.observations || '')}</textarea></div>
-    <div class="danger-zone"><button type="button" class="btn btn-destructive" onclick="store.deleteClase('${escapeHtml(classId)}');store.openClassList('${escapeHtml(materia.id)}')">Eliminar esta clase</button></div>
+    <div class="class-footer-actions"><button type="button" class="btn btn-primary" onclick="closeActiveClass()">✓ Cerrar clase</button><button type="button" class="btn btn-destructive" onclick="store.deleteClase('${escapeHtml(classId)}');store.openClassList('${escapeHtml(materia.id)}')">Eliminar esta clase</button></div>
   </div>`;
 }

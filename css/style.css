@@ -1086,6 +1086,9 @@ input[type='checkbox'] {
 .class-concept-desc { font-size: 0.85rem; color: var(--text-secondary); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .class-concept-actions { display: flex; justify-content: flex-end; margin-top: var(--space-1); }
 
+.class-header-actions { display: flex; align-items: center; gap: var(--space-2); }
+.class-footer-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); max-width: 100%; margin-top: var(--space-4); }
+
 .danger-zone { max-width: 100%; text-align: right; }
 #class-editor-mount,
 #clase-observations-area { width: 100%; min-width: 0; max-width: 100%; }
