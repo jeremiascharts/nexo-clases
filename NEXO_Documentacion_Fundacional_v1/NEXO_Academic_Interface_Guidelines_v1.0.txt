@@ -1,0 +1,97 @@
+NEXO Academic Interface Guidelines (AIG)
+Versión 1.0 
+El documento que define cómo debe comportarse la interfaz de NEXO para acompañar el aprendizaje. 
+1. Propósito
+Este documento no define componentes gráficos; define cómo debe sentirse y comportarse la interfaz. Toda decisión de diseño debe ayudar al usuario a aprender, mantener la continuidad y reducir su carga mental.
+2. Principios rectores
+El usuario nunca debe sentir que administra una aplicación; debe sentir que construye su carrera.
+La interfaz siempre prioriza la continuidad antes que la productividad.
+Cada pantalla responde: ¿Dónde estoy? ¿Qué sigue? ¿Qué construí hoy?
+La calma siempre tiene prioridad sobre el impacto visual.
+El contexto es más importante que la cantidad de información.
+3. Personalidad de NEXO
+NEXO actúa como un compañero de ingeniería: tranquilo, preciso, respetuoso y optimista. Nunca genera culpa, nunca presiona y nunca utiliza mensajes agresivos.
+4. Identidad visual
+Inspiración: Apple Human Interface Guidelines, Apple Health, macOS, Linear y Arc Browser.
+La identidad visual combina:
+Minimalismo extremo.
+Liquid Glass como material principal.
+Fondos blancos luminosos en modo claro.
+Modo oscuro elegante inspirado en macOS.
+Espacios amplios y jerarquía tipográfica impecable.
+Color utilizado para comunicar estados, no decoración.
+5. Materiales
+Material Base
+Fondo principal, limpio y silencioso.
+Material Glass
+Paneles translúcidos con blur moderado.
+Material Elevated
+Tarjetas y elementos importantes.
+Material Floating
+Acciones rápidas y controles temporales.
+Material Focus
+Resalta la actividad actual del usuario.
+6. Flujo académico
+Preparar
+Capturar
+Comprender
+Relacionar
+Practicar
+Aplicar
+Reflexionar
+Cerrar
+Continuar
+7. Reglas de navegación
+Nunca más de tres clics para una acción importante.
+Profundidad máxima de cuatro niveles.
+El usuario siempre puede volver al contexto anterior.
+Las pantallas evolucionan; no obligan a cambiar constantemente de vista.
+8. Estados
+Toda entidad posee estados claros.
+Clase
+Preparada
+En curso
+Procesando
+Pendiente
+Cerrada
+Archivada
+Concepto
+Descubierto
+Comprendido
+Practicado
+Aplicado
+Dominado
+Proyecto
+Planificado
+Activo
+Bloqueado
+Completado
+Hilo
+Abierto
+Investigando
+Resuelto
+Consolidado
+9. Microinteracciones
+Las animaciones siempre comunican significado.
+Al cerrar una clase, esta se integra visualmente a la Historia Académica.
+Los cambios de estado son suaves y naturales.
+Las transiciones nunca distraen del contenido.
+Cada confirmación debe transmitir avance.
+10. Pantallas vacías
+Nunca mostrar 'No hay datos'. Siempre explicar qué aparecerá aquí y cómo comenzar.
+11. Lenguaje
+NEXO utiliza un lenguaje humano y técnico.
+«Esta clase quedó completamente cerrada.»
+«Continuemos desde donde quedaste.»
+«Detecté dos conceptos que conviene revisar antes de la evaluación.»
+12. Accesibilidad
+Totalmente usable con teclado, mouse y táctil.
+Contraste adecuado en ambos modos.
+Tipografía grande y cómoda.
+Animaciones respetuosas con preferencias del sistema.
+13. Rendimiento
+La interfaz debe sentirse instantánea. Las acciones muestran respuesta inmediata y sincronizan en segundo plano cuando sea posible.
+14. Regla de oro
+Si dos soluciones son técnicamente equivalentes, se elige siempre la que reduzca la carga mental y haga sentir más tranquilo al usuario.
+15. Visión futura
+Este documento crecerá junto con NEXO y será la referencia obligatoria para cualquier pantalla, componente, animación o interacción desarrollada por Codex o cualquier colaborador.

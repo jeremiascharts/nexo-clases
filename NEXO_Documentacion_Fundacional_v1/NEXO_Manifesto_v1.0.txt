@@ -1,0 +1,52 @@
+NEXO Manifesto
+Versión 1.0 
+"Nunca perder el hilo." 
+Introducción
+La mayoría de las aplicaciones para estudiantes organizan información: calendarios, tareas y apuntes. NEXO nace desde una idea distinta: estudiar consiste en construir conocimiento de manera continua. El verdadero problema no es olvidar una tarea, sino perder el hilo del aprendizaje. NEXO existe para mantener esa continuidad durante toda la vida académica y profesional.
+Misión
+Construir el mejor sistema personal de continuidad académica. No para almacenar información, sino para acompañar al estudiante en su evolución y evitar que pierda el hilo de lo que está construyendo como profesional.
+Visión
+Crear la herramienta que hubiéramos querido tener desde el primer día de universidad. Una plataforma que siga siendo útil incluso después de titularse, transformándose en una memoria profesional y técnica.
+¿Qué es NEXO?
+NEXO no es una agenda, un calendario, un gestor de tareas, un cuaderno digital ni un second brain. NEXO es un Sistema Operativo Académico cuyo objetivo es mantener la continuidad del aprendizaje.
+Los cuatro pilares
+Continuidad
+Siempre responder: ¿qué sigue ahora?
+Conocimiento
+Construir conocimiento, no solo almacenar información.
+Acción
+Proponer el siguiente paso más útil.
+Evolución
+Medir crecimiento profesional, no solo actividad.
+Principios Fundamentales
+1. Nunca mostrar más información de la necesaria.
+2. Ninguna acción importante requiere más de tres clics.
+3. Cada visita debe terminar con una sensación de progreso.
+4. Nunca permitir que el usuario pierda el hilo.
+5. Todo dato existe una sola vez y puede reutilizarse.
+6. La aplicación debe enseñar, no solo almacenar.
+7. Todo debe tener continuidad.
+8. Las tareas no son el centro; el aprendizaje sí.
+9. El conocimiento vale más que el tiempo invertido.
+10. Toda función debe reducir la carga mental.
+11. El contexto siempre gana sobre la organización.
+12. Cada clic debe producir valor.
+13. NEXO evoluciona junto al usuario.
+14. Nunca generar culpa por atrasos.
+15. La belleza siempre tiene una función.
+16. NEXO habla como un compañero.
+17. La simplicidad siempre tiene la última palabra.
+Las reglas de oro
+No es un calendario, pero tiene el mejor calendario posible.
+No es una lista de tareas, pero las tareas existen cuando ayudan a aprender.
+No es una línea de tiempo, pero conserva la Historia Académica del usuario.
+No es un cuaderno, pero puede convertirse en el mejor cuaderno que haya tenido.
+No es una biblioteca, pero todo conocimiento importante termina viviendo allí.
+No es un chatbot, pero siempre acompaña al usuario.
+No es una IA, pero actúa inteligentemente.
+El flujo de NEXO
+Detectar → Capturar → Comprender → Relacionar → Practicar → Aplicar → Reflexionar → Cerrar → Continuar
+Definición de éxito
+NEXO tendrá éxito cuando el usuario piense automáticamente: "Primero voy a abrir NEXO", no porque tenga tareas pendientes, sino porque sabe que allí encontrará el siguiente paso más útil.
+Lema
+NEXO Nunca perder el hilo.  Un sistema operativo para construir conocimiento, mantener continuidad y acompañar el crecimiento de quienes aprenden para convertirse en profesionales.

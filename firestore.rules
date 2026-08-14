@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function hasNexoAccess() {
+      return request.auth != null
+        && request.auth.uid in [
+          'hlmuhqdtp4ZBsCc9d0adkKCuzB92',
+          'rclVjht1DsSQRWAOyy2qSCwfEpz1'
+        ];
+    }
+
+    match /classes/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /concepts/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /evaluations/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /tasks/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /threads/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /projects/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /decisions/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+    match /bitacora/{document} {
+      allow read, write: if hasNexoAccess();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

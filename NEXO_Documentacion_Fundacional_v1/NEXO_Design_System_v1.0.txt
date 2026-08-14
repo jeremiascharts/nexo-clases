@@ -1,0 +1,1015 @@
+
+
+
+NEXO
+DESIGN SYSTEM
+Versión 1.0
+CALMA
+CLARIDAD
+CONTINUIDAD
+
+
+
+Una interfaz blanca, minimalista y colorida, construida con materiales Liquid Glass y una lógica académica propia.
+
+
+
+
+
+NEXO  •  Nunca perder el hilo
+
+00
+Contenido
+Mapa de consulta rápida del sistema visual.
+
+N.º
+Sección
+Qué define
+01
+Fundamentos
+Propósito, principios, personalidad y regla de decisión.
+02
+Identidad visual
+Dirección estética, materiales y firma visual.
+03
+Color
+Paleta clara, oscura, estados y reglas de contraste.
+04
+Tipografía
+Familias, escala, jerarquía y composición.
+05
+Espacio y estructura
+Grid, espaciado, tamaños, radios y límites.
+06
+Liquid Glass
+Niveles de vidrio, profundidad, rendimiento y uso.
+07
+Iconografía e imágenes
+Sistema de iconos, símbolos y recursos visuales.
+08
+Movimiento
+Duraciones, curvas, transiciones y reducción de movimiento.
+09
+Navegación
+Estado Actual, capas, calendario e Historia Académica.
+10
+Componentes esenciales
+Botones, campos, tarjetas, hilos, clases y acciones.
+11
+Componentes académicos
+Conceptos, evaluaciones, estudio, bitácora y progreso.
+12
+Responsive
+Compacto, regular y expandido.
+13
+Accesibilidad
+Contraste, teclado, tacto, texto y estados.
+14
+Contenido y tono
+Mensajes, vacíos, errores y confirmaciones.
+15
+Implementación
+Tokens CSS, reglas para Codex y checklist.
+
+Cómo usar este documento Toda pantalla o componente nuevo debe comenzar revisando Fundamentos, Color, Espacio, Liquid Glass y Accesibilidad. Las decisiones de detalle se validan con el checklist final.
+
+01
+Fundamentos
+La base que ninguna decisión visual puede contradecir.
+
+Propósito del sistema
+El NEXO Design System convierte la filosofía del producto en reglas visuales y componentes repetibles. Su función es mantener coherencia durante años, reducir decisiones improvisadas y permitir que Codex construya nuevas experiencias sin diluir la identidad.
+Regla superior El usuario nunca debe sentir que está administrando una aplicación. Debe sentir que está avanzando en su carrera.
+
+Principios innegociables
+• Menos, pero mejor: mostrar únicamente lo necesario para comprender el momento y continuar.
+• La continuidad es visible: cada estado debe revelar qué ocurrió antes y qué sigue después.
+• Color con significado: el color expresa estado, prioridad o acción; nunca rellena espacio sin función.
+• La calma gobierna: ninguna cifra, alerta o animación debe provocar ansiedad innecesaria.
+• Una acción dominante: cada vista debe tener una sola acción principal claramente reconocible.
+• Progreso tangible: cada interacción importante termina con una confirmación de avance.
+• Contexto antes que navegación: las funciones aparecen dentro de la clase, proyecto o evaluación donde tienen sentido.
+Personalidad
+Rasgo
+NEXO debe sentirse
+NEXO nunca debe sentirse
+Calmo
+silencioso, ordenado, respirable
+vacío, pasivo o lento
+Preciso
+técnico, claro, confiable
+frío, rígido o burocrático
+Humano
+cercano, respetuoso, alentador
+infantil, excesivamente informal o invasivo
+Premium
+cuidado, coherente, fluido
+decorativo, ostentoso o frágil
+
+Regla de los cinco segundos
+Toda pantalla debe comprenderse mentalmente en menos de cinco segundos. Al entrar, el usuario debe reconocer el contexto, la prioridad y la próxima acción sin leer todos los detalles.
+02
+Identidad visual
+Ingeniería con la elegancia de Apple, sin copiar una interfaz existente.
+
+Dirección estética
+NEXO combina una base blanca y luminosa con materiales translúcidos, tipografía sobria, acentos vivos y profundidad sutil. El resultado debe recordar la claridad de los productos Apple, pero expresar una identidad académica y técnica propia.
+• Fondo claro blanco o gris extremadamente suave.
+• Paneles Liquid Glass para navegación y capas contextuales.
+• Contenido principal sobre superficies sólidas y muy legibles.
+• Acentos azul, verde, ámbar, rojo, morado y cian inspirados en colores de sistema.
+• Modo oscuro con negros reales, grises profundos y vidrio oscuro.
+• Formas redondeadas, pero no infantiles.
+• Mucho espacio negativo y pocas líneas divisorias.
+Firma visual de NEXO
+Elemento
+Decisión
+Forma
+Rectángulos suaves de 16 a 24 px; cápsulas solo para filtros, estados o acciones breves.
+Luz
+Reflejos suaves, bordes internos y sombras difusas de baja opacidad.
+Color
+Acentos pequeños y concentrados; la mayor parte de la interfaz permanece neutral.
+Profundidad
+Capas perceptibles sin parecer tarjetas apiladas por todas partes.
+Datos
+Progreso integrado en el contenido; evitar paneles de KPI tradicionales.
+Voz
+Mensajes directos, tranquilos y orientados a la próxima acción.
+
+03
+Color
+Una paleta luminosa, semántica y consistente en modo claro y oscuro.
+
+Regla principal
+Los colores representan significado, no asignaturas. Una asignatura puede tener un identificador secundario, pero el estado y la prioridad siempre conservan el mismo lenguaje semántico.
+Base — modo claro
+Muestra
+Token
+Valor
+Uso principal
+
+color-bg-primary
+#F5F5F7
+Fondo global
+
+color-bg-elevated
+#FFFFFF
+Superficies sólidas y contenido principal
+
+color-bg-secondary
+#EFEFF4
+Secciones secundarias
+
+color-text-primary
+#1C1C1E
+Texto principal
+
+color-text-secondary
+#636366
+Texto de apoyo
+
+color-text-tertiary
+#8E8E93
+Metadatos y ayudas
+
+color-border
+#D1D1D6
+Bordes sutiles
+
+color-separator
+#E5E5EA
+Separadores internos
+
+Base — modo oscuro
+Muestra
+Token
+Valor
+Uso principal
+
+color-bg-primary-dark
+#000000
+Fondo global
+
+color-bg-elevated-dark
+#1C1C1E
+Superficies sólidas
+
+color-bg-secondary-dark
+#2C2C2E
+Secciones secundarias
+
+color-text-primary-dark
+#F5F5F7
+Texto principal
+
+color-text-secondary-dark
+#AEAEB2
+Texto de apoyo
+
+color-text-tertiary-dark
+#8E8E93
+Metadatos
+
+color-border-dark
+#3A3A3C
+Bordes sutiles
+
+color-separator-dark
+#2C2C2E
+Separadores internos
+
+Colores semánticos — modo claro
+Muestra
+Token
+Valor
+Uso principal
+
+accent-blue
+#007AFF
+Acción principal, construcción, enlaces
+
+state-green
+#34C759
+Comprendido, completado, sincronizado
+
+state-yellow
+#FFD60A
+Pendiente, atención moderada
+
+state-orange
+#FF9500
+Próximo vencimiento o carga alta
+
+state-red
+#FF3B30
+Riesgo real, error o bloqueo
+
+state-purple
+#AF52DE
+Creatividad, proyectos y relaciones
+
+state-cyan
+#5AC8FA
+Información técnica, datos y conexión
+
+state-indigo
+#5856D6
+Conocimiento, profundidad y estudio
+
+Colores semánticos — modo oscuro
+Muestra
+Token
+Valor
+Uso principal
+
+accent-blue-dark
+#0A84FF
+Acción principal
+
+state-green-dark
+#30D158
+Comprendido y completado
+
+state-yellow-dark
+#FFD60A
+Pendiente
+
+state-orange-dark
+#FF9F0A
+Carga alta
+
+state-red-dark
+#FF453A
+Riesgo y error
+
+state-purple-dark
+#BF5AF2
+Proyectos y relaciones
+
+state-cyan-dark
+#64D2FF
+Datos y conexión
+
+state-indigo-dark
+#5E5CE6
+Conocimiento y estudio
+
+Proporción de uso
+Zona
+Proporción orientativa
+Neutrales
+80–88 % de la pantalla
+Color de acción
+5–10 %
+Estados y feedback
+3–8 %
+Decoración sin función
+0 %
+
+Accesibilidad del color
+• Nunca comunicar un estado solo con color: acompañar con icono, texto o forma.
+• El texto normal debe mantener contraste mínimo 4,5:1; texto grande, 3:1.
+• Rojo se reserva para riesgo real, bloqueo o error recuperable.
+• Ámbar indica atención, no fracaso.
+• Los gráficos deben distinguir series también mediante etiquetas, patrones o formas.
+04
+Tipografía
+Una voz visual clara, técnica y contemporánea.
+
+Familia tipográfica
+En plataformas Apple se utiliza la familia del sistema cuando esté disponible. En web, NEXO utiliza una pila segura que preserva el carácter nativo del dispositivo.
+font-family: -apple-system, BlinkMacSystemFont,              'SF Pro Display', 'SF Pro Text',              'Segoe UI', Inter, system-ui, sans-serif;
+
+Licencia y distribución NEXO no incluye ni distribuye archivos de fuentes propietarias. Utiliza fuentes instaladas por el sistema y alternativas abiertas.
+
+Escala tipográfica
+Token
+Tamaño / línea
+Peso
+Uso
+display-xl
+48 / 54 px
+700
+Portadas, hitos excepcionales
+display-lg
+36 / 42 px
+700
+Estado Actual y títulos principales
+title-1
+28 / 34 px
+700
+Título de sección
+title-2
+22 / 28 px
+650
+Subsecciones importantes
+title-3
+18 / 24 px
+600
+Tarjetas y bloques
+body-lg
+17 / 25 px
+400
+Lectura principal y móvil
+body
+15 / 22 px
+400
+Contenido estándar
+callout
+14 / 20 px
+500
+Acciones y mensajes breves
+caption
+12 / 17 px
+400
+Metadatos
+label
+11 / 14 px
+600
+Etiquetas compactas
+mono
+13 / 20 px
+400
+Código, fórmulas simples, identificadores
+
+Reglas de composición
+• No usar más de tres tamaños tipográficos dominantes en una sola vista.
+• Los títulos son breves: idealmente una línea; máximo dos.
+• El ancho de lectura recomendado es de 55 a 75 caracteres.
+• Los párrafos explicativos no deben competir con la próxima acción.
+• Los números importantes utilizan cifras tabulares cuando sea posible.
+• Las mayúsculas completas se reservan para microetiquetas y nunca para párrafos.
+Jerarquía de ejemplo
+Nivel
+Ejemplo
+Contexto
+CONTROL AUTOMÁTICO · CLASE 04
+Título
+Control PID y respuesta transitoria
+Orientación
+Antes de comenzar, revisa el error estacionario.
+Acción
+Preparar clase
+Metadato
+Hoy, 13:41 · Sala SB-029
+
+05
+Espacio y estructura
+La interfaz respira mediante una escala constante de 4 puntos.
+
+Escala de espaciado
+Token
+Valor
+Uso
+space-1
+4 px
+Separaciones internas mínimas
+space-2
+8 px
+Icono + texto, controles compactos
+space-3
+12 px
+Elementos relacionados
+space-4
+16 px
+Padding estándar móvil
+space-5
+20 px
+Tarjetas compactas
+space-6
+24 px
+Secciones y tarjetas principales
+space-8
+32 px
+Separación entre bloques
+space-10
+40 px
+Cabeceras y respiración amplia
+space-12
+48 px
+Cambio de sección
+space-16
+64 px
+Separación estructural
+space-20
+80 px
+Hero y portada
+space-24
+96 px
+Límites excepcionales
+
+Grid y anchos
+Contexto
+Regla
+Compacto
+Padding lateral 16 px; una columna; acciones fijas al alcance del pulgar.
+Regular
+Padding 24–32 px; 8 columnas; contenido máximo 960 px.
+Expandido
+Padding 40–64 px; 12 columnas; contenido máximo 1280 px.
+Lectura
+Bloque de texto máximo 760 px.
+Trabajo técnico
+Hasta 1120 px para tablas, calendarios y diagramas.
+
+Radios
+Token
+Valor
+Uso
+radius-sm
+10 px
+Campos y controles compactos
+radius-md
+14 px
+Botones y pequeñas superficies
+radius-lg
+18 px
+Tarjetas estándar
+radius-xl
+24 px
+Paneles principales y vidrio
+radius-2xl
+32 px
+Experiencias inmersivas
+radius-pill
+999 px
+Estados, filtros y cápsulas
+
+Densidad
+La densidad predeterminada es cómoda. NEXO no utiliza un modo compacto global en la primera versión. Las tablas técnicas pueden reducir el espacio vertical, pero nunca por debajo de una altura táctil de 44 px en controles interactivos.
+Regla práctica Cuando una vista parece vacía, no debe rellenarse con más componentes. Primero se revisa si la próxima acción y el contexto están suficientemente claros.
+
+06
+Liquid Glass
+El material distintivo de NEXO debe aportar contexto, no espectáculo.
+
+Principios del material
+• El vidrio se usa en navegación, controles flotantes y capas contextuales.
+• El contenido de lectura prolongada permanece sobre superficies sólidas.
+• El desenfoque nunca debe reducir legibilidad ni rendimiento.
+• El borde interno y el reflejo son más importantes que una sombra intensa.
+• En modo oscuro, el vidrio conserva profundidad sin volverse gris lechoso.
+Niveles de vidrio
+Nivel
+Claro
+Oscuro
+Uso
+Glass 1 — Subtle
+rgba(255,255,255,.58), blur 18
+rgba(28,28,30,.58), blur 18
+Barras, filtros, chips agrupados
+Glass 2 — Standard
+rgba(255,255,255,.70), blur 24
+rgba(28,28,30,.70), blur 24
+Navegación y paneles contextuales
+Glass 3 — Elevated
+rgba(255,255,255,.82), blur 36
+rgba(44,44,46,.82), blur 36
+Popover, inspector, acciones flotantes
+Glass 4 — Focus
+rgba(255,255,255,.90), blur 48
+rgba(44,44,46,.90), blur 48
+Modales críticos y modo enfoque
+
+Bordes y reflejos
+--glass-border-light: rgba(255,255,255,.72); --glass-border-dark:  rgba(255,255,255,.10); --glass-highlight:    inset 0 1px 0 rgba(255,255,255,.42); --glass-shadow:       0 12px 40px rgba(0,0,0,.10);
+
+Profundidad
+Nivel
+Contenido
+0 — Base
+Fondo global y áreas de descanso visual.
+1 — Surface
+Contenido sólido: texto, notas y datos.
+2 — Raised
+Tarjetas activas y elementos seleccionables.
+3 — Glass
+Navegación, filtros y continuidad contextual.
+4 — Floating
+Popover, inspector o acción temporal.
+5 — Modal
+Decisión que requiere atención exclusiva.
+
+Rendimiento y fallback
+• Aplicar backdrop-filter únicamente en superficies limitadas y no en listas extensas.
+• Usar una superficie sólida equivalente cuando el navegador no soporte blur.
+• Reducir blur y transparencias en dispositivos con rendimiento limitado.
+• No animar el valor de blur de forma continua.
+• Evitar múltiples capas de vidrio superpuestas.
+Prueba de calidad Si al quitar el efecto de vidrio la jerarquía deja de entenderse, la composición está mal resuelta. El material mejora la interfaz; no la sostiene por sí solo.
+
+07
+Iconografía e imágenes
+Símbolos precisos, discretos y siempre acompañados de contexto.
+
+Sistema de iconos
+La implementación web puede utilizar Lucide React como base. En plataformas nativas futuras, se preferirán símbolos del sistema. Los iconos deben compartir grosor, caja visual y nivel de detalle.
+Tamaño
+Uso
+16 px
+Metadatos, chips y acciones secundarias
+20 px
+Controles habituales
+24 px
+Navegación y acciones principales
+28–32 px
+Estados vacíos o hitos
+40+ px
+Solo ilustraciones funcionales
+
+Reglas
+• No usar emojis como iconos de interfaz.
+• No mezclar iconos sólidos y lineales en la misma jerarquía.
+• Las acciones destructivas incluyen texto cuando el resultado no sea reversible.
+• Un icono sin etiqueta solo se acepta cuando su significado sea universal y tenga tooltip accesible.
+• Los iconos de estado deben usar también forma o etiqueta, no solo color.
+Imágenes y documentos
+• Las fotografías de pizarras o documentos aparecen como evidencia, no como decoración.
+• Las miniaturas mantienen relación 4:3 o A4 según el contenido.
+• Los diagramas técnicos conservan contraste y pueden abrirse a pantalla completa.
+• Cada imagen debe tener texto alternativo o una descripción breve.
+08
+Movimiento
+Toda transición explica un cambio de estado o conserva la continuidad espacial.
+
+Escala de duración
+Token
+Duración
+Uso
+motion-instant
+80–120 ms
+Hover, presión, feedback mínimo
+motion-fast
+160–180 ms
+Menús, chips, selección
+motion-standard
+220–280 ms
+Paneles, tarjetas, cambio de estado
+motion-emphasis
+360–480 ms
+Cierre de clase, logro, transición de contexto
+motion-long
+600 ms máx.
+Hitos excepcionales; nunca en tareas repetitivas
+
+Curvas
+--ease-standard: cubic-bezier(.2,.8,.2,1); --ease-enter:    cubic-bezier(.16,1,.3,1); --ease-exit:     cubic-bezier(.4,0,1,1); --ease-spring:   cubic-bezier(.18,.89,.32,1.18);
+
+Patrones de movimiento
+Acción
+Movimiento recomendado
+Abrir una clase
+Expansión desde el bloque de horario o próxima acción.
+Cerrar una clase
+Reducción suave y traslado simbólico hacia Historia Académica.
+Crear un hilo
+Aparece junto al contenido que lo originó.
+Completar tarea
+Check, reducción de énfasis y permanencia breve antes de ordenar.
+Cambiar de contexto
+Fundido + desplazamiento corto; conservar cabecera contextual.
+Mostrar error
+Movimiento mínimo; nunca vibración agresiva.
+
+Movimiento reducido
+• Respeta prefers-reduced-motion.
+• Sustituye traslados por fundidos breves.
+• Elimina parallax, escala elástica y movimientos de profundidad.
+• La comprensión del estado no puede depender de la animación.
+09
+Navegación
+NEXO se organiza por contexto y profundidad, no por una colección de páginas.
+
+Estado Actual
+La entrada principal no se llama Inicio ni Dashboard. Se llama Estado Actual y reconstruye el momento académico: contexto, riesgo, progreso y próxima acción natural.
+Profundidad máxima
+Nivel
+Ejemplo
+1
+Estado Actual
+2
+Asignatura o proyecto
+3
+Clase, evaluación o laboratorio
+4
+Concepto, decisión o evidencia
+
+Navegación adaptativa
+Tamaño
+Patrón
+Compacto
+Barra inferior de vidrio con 4–5 destinos; acción contextual sobre el contenido.
+Regular
+Rail lateral compacto de vidrio; inspector contextual deslizable.
+Expandido
+Rail lateral + contenido central + panel contextual opcional.
+
+Destinos permanentes
+• Estado Actual.
+• Calendario.
+• Conocimiento.
+• Historia.
+• Más / Ajustes, solo cuando sea necesario.
+Calendario
+NEXO no es un calendario, pero debe incluir uno excelente. El calendario entrega contexto temporal y permite comprender clases, evaluaciones, entregas y bloques de estudio sin convertirse en el centro del producto.
+• Vista predeterminada contextual: hoy + próximos siete días.
+• La vista mensual sirve para planificación y no para ejecutar tareas.
+• Los eventos muestran estado, no solo color de asignatura.
+• Las clases excepcionales se distinguen de las recurrentes.
+• Desde un evento se abre directamente su contexto académico.
+Historia Académica
+NEXO no es una línea de tiempo, pero conserva una. Historia muestra hitos de crecimiento, no cada modificación del sistema. Debe sentirse como una narrativa profesional acumulativa.
+• Incluir primeras aplicaciones, proyectos terminados, conceptos dominados y decisiones relevantes.
+• Permitir filtrar por competencia, asignatura, proyecto o periodo.
+• Los hitos pueden abrir su evidencia original.
+• Nunca convertir Historia en un registro técnico de actividad.
+10
+Componentes esenciales
+La base interactiva que debe mantenerse consistente en toda la aplicación.
+
+Botones
+Variante
+Uso
+Reglas
+Primary
+Única acción dominante
+Azul sólido; máximo uno por región visual.
+Secondary
+Acción alternativa
+Superficie neutral o vidrio; no competir con Primary.
+Ghost
+Acciones terciarias
+Sin fondo permanente; feedback al hover/focus.
+Destructive
+Eliminar o abandonar
+Rojo solo cuando el resultado sea significativo.
+Icon
+Acción compacta
+Caja mínima 44×44 px en táctil; tooltip en escritorio.
+Floating
+Acción contextual
+Vidrio elevado; aparece solo cuando el contexto lo justifica.
+
+Tamaños de botón
+Tamaño
+Altura
+Uso
+Small
+32 px
+Filtros y barras densas
+Medium
+40 px
+Escritorio
+Large
+48 px
+Acción principal y móvil
+Touch minimum
+44 px
+Área interactiva mínima
+
+Campos y formularios
+• Etiqueta visible sobre el control; placeholder solo como ejemplo.
+• Validación al salir del campo o al intentar continuar; evitar errores prematuros.
+• Formularios extensos se dividen en pasos o se revelan progresivamente.
+• El foco usa anillo azul de 2 px con separación visual suficiente.
+• Las fechas y horas usan controles nativos cuando mejoren accesibilidad.
+• Guardar automáticamente cuando el riesgo de pérdida sea alto.
+Tarjetas y superficies
+Tipo
+Cuándo usar
+Surface
+Lectura, apuntes, datos persistentes
+Raised card
+Elemento seleccionable o grupo independiente
+Glass panel
+Navegación, inspector, controles contextuales
+Callout
+Una conclusión o recomendación importante
+Metric
+Valor único que realmente cambia una decisión
+
+Evitar el dashboard de tarjetas No envolver cada bloque en una tarjeta. Las superficies deben responder a jerarquía y agrupación reales, no a una costumbre visual.
+
+Feedback
+Patrón
+Uso
+Inline
+Validación o información junto al elemento
+Toast
+Confirmación breve, no crítica
+Banner
+Estado persistente que afecta la sesión
+Modal
+Decisión exclusiva o irreversible
+Undo
+Acciones reversibles como cerrar hilo o archivar
+
+11
+Componentes académicos
+Los objetos que convierten NEXO en un sistema de continuidad y no en un organizador genérico.
+
+Próxima Acción Natural
+Es el componente más importante. Presenta una acción concreta, su motivo y el contexto mínimo para ejecutarla. Nunca muestra varias prioridades equivalentes.
+Parte
+Contenido
+Contexto
+Asignatura, proyecto o evaluación
+Acción
+Verbo claro: preparar, cerrar, practicar, confirmar
+Motivo
+Por qué es la mejor acción ahora
+Duración
+Estimación opcional y realista
+Salida
+Qué quedará resuelto al terminar
+
+Bloque de clase
+Estado
+Interfaz dominante
+Programada
+Horario, objetivo y material previo
+Preparación
+Resumen anterior, dudas abiertas, qué observar
+En curso
+Captura rápida, notas, imágenes y marcadores
+Procesamiento
+Resumen, conceptos, dudas, tareas y nivel de comprensión
+Pendiente
+El mínimo necesario para cerrarla
+Cerrada
+Aprendizaje consolidado y próximo repaso
+
+Hilo abierto
+Representa cualquier asunto que rompe continuidad: duda, ejercicio, confirmación, corrección, archivo faltante o decisión técnica. Debe conservar su origen y una próxima acción.
+Campo visible
+Regla
+Título
+Una frase accionable
+Origen
+Clase, proyecto o evaluación que lo generó
+Estado
+Abierto, investigando, resuelto, consolidado
+Prioridad
+Solo si cambia la próxima acción
+Siguiente paso
+Verbo y resultado esperado
+
+Concepto de conocimiento
+• Existe una sola vez y puede relacionarse con múltiples contextos.
+• Muestra estado de dominio: descubierto, comprendido, practicado, aplicado, dominado.
+• Incluye evidencias, errores frecuentes, fórmulas, recursos y relaciones.
+• El color expresa dominio, no asignatura.
+Evaluación
+• La fecha es importante, pero no domina la ficha.
+• Muestra contenidos cubiertos, brechas, práctica y nivel de preparación.
+• El radar usa estados descriptivos antes que porcentajes falsamente precisos.
+• Después de la evaluación, solicita reflexión y registra errores útiles.
+Modo estudio
+• Elimina navegación secundaria y distracciones.
+• Mantiene objetivo, tiempo, material y notas en una sola composición.
+• Finaliza con evidencia, comprensión posterior y siguiente contacto.
+• No celebra tiempo acumulado como indicador principal.
+Bitácora técnica
+• Estructura: problema, alternativas, criterio, decisión, riesgo, resultado y aprendizaje.
+• Permite relacionar normas, conceptos, proyectos y evidencias.
+• La lectura debe recordar una ficha técnica moderna, no un formulario administrativo.
+Pulso Académico
+El pulso resume continuidad, comprensión, carga y riesgo. Debe traducirse en una recomendación y nunca funcionar como una calificación moral.
+Regla de precisión No presentar decimales ni porcentajes exactos cuando los datos no los justifican. Preferir estados como estable, requiere atención o recuperación activa.
+
+12
+Responsive
+Una misma experiencia adaptada a tres modos de espacio.
+
+Modo
+Ancho orientativo
+Composición
+Compacto
+320–767 px
+Una columna, barra inferior, paneles apilados, acciones al pulgar.
+Regular
+768–1199 px
+Rail lateral, 8 columnas, inspector sobrepuesto o deslizable.
+Expandido
+1200 px o más
+Rail, 12 columnas, panel contextual persistente opcional.
+
+Reglas móviles
+• Priorizar la próxima acción sobre el resumen global.
+• Los controles frecuentes se ubican en la mitad inferior.
+• No usar tablas anchas como primera opción; transformar en listas estructuradas.
+• El calendario semanal puede desplazarse horizontalmente solo cuando sea imprescindible.
+• Los formularios usan una sola columna.
+• Los paneles Liquid Glass evitan ocupar toda la pantalla si bloquean contenido esencial.
+Reglas de escritorio
+• El ancho adicional se utiliza para contexto, no para mostrar más ruido.
+• El panel derecho solo aparece cuando existe información relacionada útil.
+• El contenido principal mantiene un ancho de lectura controlado.
+• Atajos de teclado visibles en menús y acciones frecuentes.
+Touch, mouse y teclado
+Entrada
+Requisito
+Táctil
+Área mínima 44×44 px; separación suficiente; sin depender de hover.
+Mouse
+Estados hover discretos y cursores correctos.
+Trackpad
+Gestos solo como atajo, nunca como único acceso.
+Teclado
+Orden lógico, foco visible y atajos no conflictivos.
+
+13
+Accesibilidad
+La calidad de NEXO incluye a quien usa la aplicación de otra manera.
+
+Requisitos mínimos
+• WCAG 2.2 nivel AA como objetivo de la aplicación web.
+• Contraste 4,5:1 para texto normal y 3:1 para texto grande o elementos gráficos esenciales.
+• Zoom al 200 % sin pérdida de contenido ni funcionalidad.
+• Navegación completa con teclado.
+• Foco visible y consistente.
+• Textos alternativos para imágenes y evidencias visuales.
+• Encabezados semánticos y regiones de navegación identificables.
+• Mensajes dinámicos importantes anunciados mediante regiones aria-live.
+Vidrio accesible
+• El texto nunca se coloca sobre un fondo cuyo contraste dependa del contenido situado detrás.
+• Las superficies de vidrio usan una capa neutral suficiente para estabilizar la legibilidad.
+• El modo de alto contraste reemplaza transparencias por superficies sólidas.
+• El brillo decorativo no debe ocultar bordes de foco.
+Cognición y atención
+• Una decisión principal por vista.
+• Lenguaje directo y bloques breves.
+• Progreso reversible y guardado automático.
+• No utilizar temporizadores visualmente agresivos.
+• No mostrar simultáneamente todos los atrasos durante la recuperación.
+Accesibilidad como producto La accesibilidad no es una revisión final. Cada componente debe incluirla en su definición, estados y criterios de aceptación.
+
+14
+Contenido y tono
+NEXO habla como un compañero profesional que conoce el contexto.
+
+Principios de escritura
+• Comenzar con la información útil, no con una explicación del sistema.
+• Usar verbos concretos: revisar, preparar, cerrar, practicar, relacionar.
+• Evitar lenguaje culpabilizante, infantil o excesivamente motivacional.
+• Explicar consecuencias y recuperación en los errores.
+• Preferir “puedes continuar” antes que “éxito”.
+Mensajes de ejemplo
+Situación
+Texto NEXO
+Clase cerrada
+Esta clase quedó completamente cerrada. El próximo repaso será el jueves.
+Atraso
+Continuemos desde donde quedaste. Hoy basta con resolver estos dos pasos.
+Error de red
+No pude sincronizar todavía. Tus cambios siguen guardados y volveré a intentarlo.
+Campo faltante
+Falta la fecha para poder ubicar esta evaluación en tu calendario.
+Pantalla vacía
+Aquí aparecerán tus decisiones técnicas. Registra la primera cuando debas justificar una elección.
+Riesgo
+Esta evaluación depende de dos conceptos que todavía necesitan práctica.
+
+Microcopy de acciones
+Evitar
+Preferir
+Aceptar
+Guardar decisión
+Enviar
+Crear hilo
+OK
+Entendido
+Completar
+Cerrar clase
+Cancelar
+Volver sin guardar
+Eliminar
+Eliminar definitivamente
+
+15
+Implementación
+Tokens y reglas concretas para construir NEXO con Codex.
+
+Tokens CSS iniciales
+:root {   --nexo-bg: #F5F5F7;   --nexo-surface: #FFFFFF;   --nexo-text: #1C1C1E;   --nexo-muted: #636366;   --nexo-border: #D1D1D6;   --nexo-accent: #007AFF;   --nexo-success: #34C759;   --nexo-warning: #FFD60A;   --nexo-danger: #FF3B30;   --nexo-purple: #AF52DE;   --nexo-radius: 18px;   --nexo-glass: rgba(255,255,255,.70);   --nexo-glass-blur: 24px; }  [data-theme='dark'] {   --nexo-bg: #000000;   --nexo-surface: #1C1C1E;   --nexo-text: #F5F5F7;   --nexo-muted: #AEAEB2;   --nexo-border: #3A3A3C;   --nexo-accent: #0A84FF;   --nexo-success: #30D158;   --nexo-danger: #FF453A;   --nexo-glass: rgba(28,28,30,.70); }
+
+Estructura de componentes
+components/   primitives/       # Button, Input, Dialog, Popover   materials/        # Surface, GlassPanel, FloatingLayer   navigation/       # AppRail, BottomBar, ContextHeader   continuity/       # NextAction, RecoveryPlan, OpenThread   academics/        # ClassBlock, Assessment, Concept, Course   knowledge/        # KnowledgeNode, Evidence, Relation   history/          # AcademicMilestone, HistoryStream   feedback/         # InlineMessage, Toast, EmptyState
+
+Reglas para Codex
+1. Antes de crear un componente, buscar uno equivalente en la biblioteca.
+2. Usar tokens; no escribir colores, radios o sombras arbitrarios dentro del componente.
+3. Cada componente debe documentar propósito, variantes, estados, accesibilidad y ejemplo de uso.
+4. No agregar dependencias visuales sin justificar qué problema resuelven.
+5. No crear un dashboard de tarjetas como solución predeterminada.
+6. Cada vista debe identificar una acción primaria y un contexto visible.
+7. El modo claro y oscuro se implementan al mismo tiempo.
+8. Toda interacción debe funcionar con teclado y táctil.
+9. Agregar pruebas visuales para estados vacíos, carga, error y datos extensos.
+10. Las animaciones deben respetar prefers-reduced-motion.
+Criterios de aceptación visual
+☐ ¿La vista se entiende en cinco segundos?
+☐ ¿Existe una sola acción dominante?
+☐ ¿El color tiene un significado claro?
+☐ ¿El contenido sigue siendo legible sin Liquid Glass?
+☐ ¿El modo oscuro conserva jerarquía y contraste?
+☐ ¿Funciona desde 320 px hasta pantalla expandida?
+☐ ¿Todos los controles tienen estados de foco, hover, presión, deshabilitado y carga?
+☐ ¿El lenguaje acompaña sin generar culpa?
+☐ ¿La acción importante requiere como máximo tres clics?
+☐ ¿La interacción termina mostrando progreso o próxima continuidad?
+Gobernanza del sistema
+Toda nueva regla se propone primero como cambio al Design System. Los componentes experimentales permanecen fuera de la biblioteca hasta demostrar uso repetido. Las excepciones deben documentar contexto, duración y motivo.
+Principio final. Si dos soluciones funcionan igual, NEXO elige la que reduzca más la carga mental y conserve mejor la continuidad.
+A
+Apéndice: matriz rápida de decisiones
+Una guía para resolver dudas frecuentes sin improvisar.
+
+Pregunta
+Decisión predeterminada
+¿Tarjeta o sección abierta?
+Sección abierta, salvo que el contenido sea independiente o seleccionable.
+¿Sólido o vidrio?
+Sólido para lectura; vidrio para navegación y contexto.
+¿Color o neutral?
+Neutral, salvo que el color comunique acción o estado.
+¿Modal o panel?
+Panel cuando se conserve contexto; modal solo para atención exclusiva.
+¿Porcentaje o estado?
+Estado descriptivo si el porcentaje no está respaldado por evidencia real.
+¿Notificación o esperar?
+Esperar, salvo que el evento cambie una obligación próxima.
+¿Más datos o resumen?
+Resumen primero; detalles bajo demanda.
+¿Nueva página o acción contextual?
+Acción contextual si pertenece al objeto actual.
+¿Animación o cambio instantáneo?
+Animación breve solo si explica origen, destino o estado.
+¿Una o varias prioridades?
+Una próxima acción natural.
+
+Estados obligatorios por componente
+Estado
+Descripción
+Default
+Apariencia normal y contenido representativo.
+Hover
+Solo escritorio; no cambia estructura.
+Focus visible
+Anillo accesible y contraste suficiente.
+Pressed
+Respuesta táctil o visual inmediata.
+Disabled
+Legible, no interactivo y con motivo cuando corresponda.
+Loading
+Mantiene tamaño; evita saltos de layout.
+Empty
+Explica propósito y ofrece una primera acción.
+Error
+Explica qué ocurrió, qué se conservó y cómo continuar.
+Success
+Confirma avance y muestra el siguiente paso cuando exista.
+
+Cierre
+El NEXO Design System no busca producir pantallas visualmente similares; busca producir experiencias coherentes. La identidad aparece cuando cada decisión —color, espacio, material, movimiento, lenguaje y contexto— trabaja para que el estudiante nunca pierda el hilo.

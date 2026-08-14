@@ -1,0 +1,493 @@
+DOCUMENTO FUNDACIONAL · PRODUCTO Y LÓGICA
+NEXO Core Intelligence
+La inteligencia que mantiene la continuidad del aprendizaje
+
+
+
+“NEXO siempre intenta responder la siguiente pregunta antes que el usuario.”
+
+
+
+
+Versión
+1.0
+Estado
+Documento base aprobado para diseño y desarrollo
+Proyecto
+NEXO · Sistema Operativo Académico
+Principio rector
+Nunca perder el hilo
+
+Índice del documento
+1. Resumen ejecutivo
+2. Principios de inteligencia
+3. Modelo de estado
+4. Estado Actual
+5. Motor de Contexto
+6. Motor de Continuidad
+7. Motor de Prioridad
+8. Próxima Acción Natural
+9. Modo Recuperación
+10. Pulso Académico
+11. Motor de Conocimiento
+12. Reflexión y evidencia
+13. Competencias
+14. Calendario e Historia Académica
+15. Motor de Calma
+16. Transparencia y control
+17. Alcance de la primera versión
+18. Ejemplo operativo
+19. Criterios de aceptación
+20. Principio supremo
+Relación con los demás documentos
+El Manifesto define por qué existe NEXO. El UX Bible define cómo debe sentirse. Las Academic Interface Guidelines establecen cómo debe comportarse la interfaz. Este documento define cómo debe pensar el producto.
+
+
+1. Resumen ejecutivo
+NEXO Core Intelligence es el conjunto de reglas, estados y decisiones que permite que la aplicación actúe como un compañero académico. No es un chatbot, no reemplaza al profesor y no depende de inteligencia artificial para funcionar. Su primera versión puede operar mediante reglas deterministas, datos del calendario, estados académicos y preferencias del usuario.
+Su objetivo no es decidir por la persona, sino reducir fricción: reconstruir el contexto, detectar asuntos inconclusos, ordenar prioridades y proponer una próxima acción comprensible y útil.
+Definición central
+NEXO interpreta el momento académico del usuario y transforma información dispersa en continuidad: dónde quedó, qué está bloqueado, qué puede esperar y cuál es el paso que más valor aporta ahora.
+
+1.1 Resultado esperado
+El usuario sabe dónde está dentro del semestre.
+El usuario comprende qué necesita atención y por qué.
+El usuario recibe una próxima acción concreta, no una lista infinita.
+Cada actividad deja continuidad, evidencia o conocimiento reutilizable.
+Volver después de varios días es sencillo y no genera culpa.
+1.2 Lo que no hace
+No califica moralmente la conducta del usuario.
+No inventa prioridades sin explicar sus motivos.
+No oculta información importante para simplificar una pantalla.
+No utiliza notificaciones para aumentar artificialmente el uso.
+No confunde actividad con aprendizaje.
+2. Principios de inteligencia
+Continuidad antes que productividad
+La pregunta principal es qué permite continuar, no qué aumenta la cantidad de tareas completadas.
+Contexto antes que contenido
+La misma información cambia de relevancia según el horario, la asignatura, una evaluación próxima o el estado del usuario.
+Una recomendación principal
+La interfaz puede mostrar alternativas, pero debe existir una acción recomendada claramente identificada.
+Explicabilidad
+Toda recomendación importante debe poder responder: “¿Por qué me estás mostrando esto?”
+Control del usuario
+El usuario puede posponer, descartar o corregir una recomendación sin castigo.
+Reglas primero, IA después
+La primera versión debe ser útil, predecible y auditable sin depender de modelos externos.
+Calma como restricción
+Una decisión correcta que aumenta innecesariamente la ansiedad debe reformularse.
+
+3. Modelo de estado
+NEXO no entiende el semestre como una colección de páginas, sino como un sistema de objetos que cambian de estado. Las recomendaciones nacen de esos estados y de las relaciones entre ellos.
+Entidad
+Estados base
+Pregunta que responde
+Clase
+Programada · Preparación · En curso · Procesamiento · Cerrada
+¿Esta clase está realmente integrada al aprendizaje?
+Concepto
+Descubierto · Comprendido · Practicado · Aplicado · Dominado
+¿Qué evidencia existe del nivel de dominio?
+Evaluación
+Lejana · Preparación · Estudio · Lista · Realizada · Reflexionada
+¿Qué falta para llegar preparado y aprender del resultado?
+Tarea
+Capturada · Planificada · En curso · Bloqueada · Terminada
+¿Qué acción concreta falta ejecutar?
+Hilo
+Abierto · Investigando · Resuelto · Consolidado
+¿Qué asunto sigue inconcluso?
+Proyecto
+Planificado · Activo · Bloqueado · Entregado · Reflexionado
+¿Qué decisiones y aprendizajes produce el proyecto?
+Decisión técnica
+Detectada · Justificada · Aplicada · Verificada
+¿Qué criterio profesional se está construyendo?
+
+3.1 Reglas de transición
+Un estado nunca cambia solo para mejorar un indicador.
+Los cambios automáticos deben ser reversibles o confirmables cuando exista ambigüedad.
+Cerrar no significa ocultar: significa que existe una conclusión y un siguiente contacto programado cuando corresponda.
+Los estados pueden avanzar o retroceder. Un concepto dominado puede volver a “practicado” si la evidencia se vuelve antigua o insuficiente.
+Cada transición relevante debe dejar fecha, origen y motivo.
+4. Estado Actual
+Estado Actual es la representación viva del momento académico del usuario. No es una pantalla fija ni un dashboard. Se reconstruye cada vez que NEXO se abre o cuando ocurre un cambio importante.
+Dimensión
+Datos considerados
+Salida visible
+Tiempo
+Fecha, hora, horario de clases, plazos
+Qué está ocurriendo ahora o próximamente
+Continuidad
+Última acción, clases sin cerrar, hilos abiertos
+Dónde quedó el usuario
+Riesgo
+Fechas, peso de evaluaciones, bloqueos, atrasos
+Qué requiere atención
+Capacidad
+Tiempo disponible, energía declarada, carga del día
+Qué es realista hacer
+Conocimiento
+Dominio, práctica, errores, dependencias
+Qué conviene estudiar
+Historia
+Hitos recientes y progreso
+Qué se construyó
+
+Salida mínima del Estado Actual
+1) contexto breve, 2) una prioridad, 3) una próxima acción, 4) una señal de progreso y 5) acceso al calendario o detalle completo cuando el usuario lo solicite.
+
+
+5. Motor de Contexto
+El Motor de Contexto determina qué información es útil en el momento presente. El contenido no desaparece: cambia su jerarquía.
+Momento
+Prioridad de interfaz
+Elementos secundarios
+Antes de una clase
+Objetivo, resumen anterior, dudas abiertas, materiales
+Tareas generales y métricas
+Durante una clase
+Captura rápida, conceptos, fotos, dudas, acciones contextuales
+Calendario completo
+Después de una clase
+Resumen, tres ideas, nivel de comprensión, hilo o tarea
+Contenido no relacionado
+Día de evaluación
+Cobertura, brechas, material esencial, logística
+Indicadores históricos
+Sesión de estudio
+Objetivo, material, temporizador, notas
+Navegación general
+Semana de recuperación
+Tres pasos realistas y fechas críticas
+Lista total de pendientes
+
+5.1 Señales de contexto
+Horario oficial y eventos específicos.
+Pantalla o entidad abierta.
+Última acción realizada.
+Fecha de evaluaciones y entregas.
+Estado de clases y contenidos relacionados.
+Tiempo disponible y energía declarada, cuando el usuario quiera registrarlos.
+Conectividad y sincronización, para conservar continuidad sin depender de internet.
+6. Motor de Continuidad
+El Motor de Continuidad identifica cadenas incompletas. Una cadena puede comenzar en una clase y terminar en una práctica, un repaso o una decisión técnica. El motor busca el punto exacto donde el proceso se interrumpió.
+Cadena
+Interrupción detectada
+Acción sugerida
+Clase → resumen → repaso
+Clase terminada sin cierre
+Completar cierre de tres minutos
+Duda → investigación → respuesta
+Duda sin seguimiento
+Convertir en hilo y definir fuente o pregunta
+Evaluación → preparación → reflexión
+Evaluación realizada sin revisión
+Registrar error principal y próxima mejora
+Proyecto → decisión → evidencia
+Decisión aplicada sin justificación
+Añadir criterio, norma o cálculo
+Concepto → práctica → aplicación
+Concepto comprendido sin ejercicio
+Resolver una evidencia breve
+
+6.1 Indicadores internos de pérdida de hilo
+Clases pasadas que permanecen en “Programada”, “En curso” o “Procesamiento”.
+Hilos sin actualización durante un periodo configurable.
+Tareas relacionadas con evaluaciones que no tienen una siguiente acción.
+Conceptos requeridos por una evaluación que carecen de práctica.
+Varias visitas sin una acción cerrada o sin progreso registrado.
+Diferencia entre el calendario previsto y lo que el usuario confirmó que realmente ocurrió.
+
+7. Motor de Prioridad
+NEXO no ordena únicamente por fecha. La prioridad combina urgencia, impacto académico, dependencias, esfuerzo, continuidad y capacidad actual. En la primera versión se utilizará un sistema de reglas y puntajes transparentes.
+Factor
+Pregunta
+Escala inicial
+Urgencia
+¿Cuánto falta para el plazo o evento?
+0 a 5
+Impacto
+¿Qué consecuencia tiene no atenderlo?
+0 a 5
+Dependencias
+¿Bloquea otras actividades o conocimientos?
+0 a 4
+Continuidad
+¿Cierra un proceso ya iniciado?
+0 a 4
+Brecha de dominio
+¿Falta comprensión o práctica esencial?
+0 a 4
+Esfuerzo
+¿Puede completarse con el tiempo disponible?
+Ajuste de -2 a +2
+Capacidad actual
+¿Es compatible con energía y contexto?
+Ajuste de -2 a +2
+
+Puntaje conceptual inicial
+Prioridad = urgencia + impacto + dependencias + continuidad + brecha de dominio + ajustes por esfuerzo y capacidad. El puntaje ayuda a ordenar, pero las reglas de seguridad, calendario y decisiones explícitas del usuario tienen precedencia.
+
+7.1 Reglas de desempate
+1.  Primero, proteger compromisos con fecha fija y alto impacto.
+2.  Luego, cerrar procesos pequeños que recuperen continuidad.
+3.  Después, atender dependencias que desbloqueen varias actividades.
+4.  Preferir una acción realizable hoy frente a una prioridad abstracta demasiado grande.
+5.  Cuando dos opciones sean equivalentes, favorecer la que reduzca carga mental.
+8. Principio de la Próxima Acción Natural
+La Próxima Acción Natural es la recomendación central de NEXO. Debe ser concreta, breve, ejecutable y coherente con el contexto.
+Pregunta suprema
+¿Cuál es la siguiente acción que tiene más sentido para este usuario, en este momento, considerando lo que ya aprendió, lo que está construyendo y lo que todavía necesita resolver?
+
+8.1 Requisitos de una buena próxima acción
+Comienza con un verbo claro.
+Puede iniciarse inmediatamente o indica qué requisito falta.
+Tiene un alcance pequeño y visible.
+Explica por qué aparece cuando no sea obvio.
+Permite posponer, sustituir o marcar como incorrecta.
+Al completarse produce una transición de estado o una evidencia.
+Mala recomendación
+Mejor recomendación
+Estudiar Control Automático
+Resolver el ejercicio PID pendiente y registrar el error principal.
+Ponerte al día
+Cerrar la clase del miércoles con un resumen de tres ideas.
+Preparar evaluación
+Practicar dos problemas de cortocircuito porque aún no existe evidencia aplicada.
+Revisar proyecto
+Confirmar la protección seleccionada y anotar el criterio utilizado.
+
+
+9. Modo Recuperación
+El Modo Recuperación se activa cuando el usuario indica que perdió el control o cuando NEXO detecta una acumulación significativa. Su propósito es reconstruir continuidad, no limpiar todas las listas.
+9.1 Flujo
+1.  Confirmar qué clases, evaluaciones o entregas cambiaron.
+2.  Identificar compromisos con fecha fija y consecuencias reales.
+3.  Separar lo imprescindible de lo recuperable y lo descartable.
+4.  Crear un plan inicial de máximo tres acciones.
+5.  Distribuir el resto en días posteriores sin sobrecargar el día actual.
+6.  Celebrar la recuperación de continuidad, no la eliminación total de pendientes.
+9.2 Lenguaje permitido
+Evitar
+Usar
+Tienes 14 tareas atrasadas.
+Vamos a recuperar el control paso a paso.
+Perdiste tu racha.
+Continuemos desde donde quedaste.
+Debes completar todo hoy.
+Hoy basta con proteger estos tres compromisos.
+Estás en riesgo.
+Esta asignatura requiere atención por estas razones.
+
+10. Pulso Académico
+El Pulso Académico resume el estado del semestre sin convertirlo en una nota moral. Debe ser explicable y descomponerse en dimensiones concretas.
+Dimensión
+Qué observa
+Ejemplo de interpretación
+Continuidad
+Clases cerradas, hilos, siguiente acción
+Hay tres clases sin procesar.
+Carga
+Plazos, evaluaciones y esfuerzo estimado
+La carga de esta semana es alta.
+Comprensión
+Estados y evidencias de conceptos
+Viste el contenido, pero falta práctica.
+Cumplimiento
+Tareas y compromisos con fecha
+Las entregas están controladas.
+Riesgo
+Impacto, atraso y dependencias
+Control Automático necesita atención.
+Recuperación
+Capacidad de volver al flujo
+El plan de recuperación está avanzando.
+
+Regla de presentación
+El Pulso nunca debe mostrarse solo como un número. Siempre debe incluir una explicación breve y una recomendación accionable.
+
+
+11. Motor de Conocimiento
+El Motor de Conocimiento transforma registros dispersos en objetos relacionados. Un concepto existe una sola vez y puede aparecer en clases, proyectos, evaluaciones, errores y decisiones técnicas.
+Objeto
+Relaciones posibles
+Concepto
+Asignaturas, clases, ejercicios, evaluaciones, proyectos
+Fórmula
+Concepto, variables, unidades, ejemplos, errores frecuentes
+Norma
+Decisiones, proyectos, requisitos, evidencias
+Error
+Ejercicio, concepto, causa, corrección, repetición
+Decisión técnica
+Problema, alternativas, norma, cálculo, riesgo, resultado
+Evidencia
+Concepto, competencia, fecha, nivel, archivo o respuesta
+
+11.1 Creación de relaciones
+El usuario puede relacionar manualmente desde cualquier contexto.
+NEXO puede sugerir relaciones por coincidencia de términos, asignatura o actividad, pero no debe confirmarlas silenciosamente cuando sean ambiguas.
+Las relaciones deben tener tipo: “depende de”, “aplica en”, “contrasta con”, “evidencia”, “error relacionado” u otro definido.
+El grafo visual es una representación secundaria; la relación útil existe aunque el usuario nunca abra el grafo.
+12. Reflexión y evidencia
+NEXO no considera que un contenido está aprendido solo porque fue leído o anotado. Las transiciones de dominio requieren evidencia proporcional al nivel.
+Nivel
+Evidencia mínima sugerida
+Descubierto
+El concepto apareció en una clase o material.
+Comprendido
+Explicación breve con palabras propias.
+Practicado
+Ejercicio, pregunta o procedimiento completado.
+Aplicado
+Uso dentro de un laboratorio, proyecto o decisión.
+Dominado
+Aplicación consistente, explicación y detección de errores.
+
+12.1 Reflexiones por actividad
+Actividad
+Pregunta de cierre
+Clase
+¿Qué cambió en tu comprensión?
+Laboratorio
+¿Qué resultado te sorprendió y por qué?
+Proyecto
+¿Qué decisión técnica tomaste y qué alternativa descartaste?
+Evaluación
+¿Qué error explica mejor la diferencia entre preparación y resultado?
+Sesión de estudio
+¿Qué puedes hacer ahora que antes no podías?
+
+13. Motor de Competencias
+Las competencias representan capacidades profesionales construidas mediante evidencias. No se calculan directamente desde las notas ni desde el tiempo de estudio.
+Competencia de ejemplo
+Evidencias posibles
+Diseño de instalaciones eléctricas
+Memorias de cálculo, planos, selección de equipos, revisión normativa
+Protecciones eléctricas
+Cálculos, coordinación, curvas, decisiones justificadas
+Automatización y PLC
+Programas, laboratorios, diagnóstico, integración de sensores
+Control automático
+Modelos, ejercicios, simulaciones, aplicación de controladores
+Gestión de proyectos
+Planificación, riesgos, costos, coordinación y reflexión
+Comunicación técnica
+Informes, presentaciones, documentación y defensa de decisiones
+
+Precaución
+Los porcentajes de competencia son aproximaciones orientativas. NEXO debe mostrar las evidencias que los sustentan y permitir que el usuario los corrija.
+
+14. Calendario e Historia Académica
+NEXO no es un calendario, pero necesita uno excelente. Tampoco es una línea de tiempo, pero conserva una Historia Académica. Ambos cumplen funciones distintas.
+Herramienta
+Función
+No debe convertirse en
+Calendario
+Representar compromisos, clases, plazos y disponibilidad futura.
+La pantalla principal permanente ni una lista de ansiedad.
+Historia Académica
+Narrar hitos, aprendizajes, proyectos y evolución.
+Un registro automático de cada clic o evento irrelevante.
+Línea de continuidad
+Mostrar qué procesos siguen abiertos entre pasado y futuro.
+Una cronología decorativa sin acciones.
+
+14.1 Criterios para un hito
+Representa un aprendizaje, aplicación, decisión o logro significativo.
+Puede explicarse en una frase comprensible.
+Tiene evidencia asociada o una reflexión del usuario.
+Aporta a la historia profesional, no solo a la administración del semestre.
+El usuario puede editar, ocultar o destacar el hito.
+15. Motor de Calma
+El Motor de Calma es una restricción transversal. Decide cómo resumir, agrupar y presentar la información cuando la cantidad de asuntos activos puede aumentar la ansiedad.
+Mostrar una prioridad principal y un número limitado de asuntos secundarios.
+Agrupar elementos similares sin ocultar fechas o consecuencias importantes.
+Evitar rojo intenso salvo situaciones críticas y verificables.
+No presentar contadores de atraso como elemento dominante.
+Ofrecer una salida clara cuando el usuario no sabe por dónde empezar.
+Usar lenguaje neutral, específico y respetuoso.
+Desactivar estímulos, animaciones o sonidos durante el modo estudio.
+15.1 Límite de simplificación
+Calma no significa ocultar. El usuario debe poder abrir el detalle completo, revisar la lógica de prioridad y acceder a todos sus datos. La interfaz resume; nunca manipula.
+16. Transparencia, privacidad y control
+Cada recomendación importante incluye una explicación accesible.
+El usuario puede corregir horarios, estados, prioridades y relaciones.
+Los cálculos del Pulso y de prioridad deben documentarse.
+Las acciones automáticas sensibles requieren confirmación.
+La información académica pertenece al usuario y debe poder exportarse.
+No se utiliza información para publicidad ni para generar presión de uso.
+Una futura IA nunca debe cambiar datos académicos sin aprobación explícita.
+
+17. Alcance de la primera versión
+La primera versión debe demostrar continuidad real sin intentar implementar todo el sistema futuro.
+Incluido en v1
+Postergado
+Estado Actual basado en calendario y estados
+Recomendaciones generativas avanzadas
+Próxima Acción Natural con reglas
+Knowledge Graph visual complejo
+Clases antes, durante y después
+Reconocimiento automático profundo de apuntes
+Hilos, tareas, evaluaciones y decisiones
+Integraciones con múltiples LMS
+Modo Recuperación
+Predicción de desempeño
+Pulso Académico explicable
+Asistente conversacional
+Calendario y primera Historia Académica
+Colaboración entre usuarios
+
+17.1 Reglas técnicas para v1
+Todas las decisiones deben ser reproducibles y comprobables.
+Las reglas se almacenan de forma centralizada, no dispersas en componentes visuales.
+Cada recomendación guarda motivo, fecha, objeto relacionado y resultado.
+El sistema debe funcionar con datos incompletos y explicar qué falta.
+La experiencia básica debe seguir siendo útil sin IA externa.
+18. Ejemplo operativo
+Ejemplo conceptual de un miércoles con clase de Control Automático.
+Momento
+Lectura del sistema
+Respuesta de NEXO
+09:00
+Clase a las 13:41; existe una duda de la clase anterior.
+Mostrar preparación breve y la duda pendiente.
+13:30
+La clase comienza pronto.
+Cambiar a modo clase: objetivo, apuntes rápidos y acciones contextuales.
+18:15
+La clase terminó; no existe resumen.
+Proponer un cierre de tres minutos.
+18:20
+El usuario registra una duda sobre PID.
+Crear hilo relacionado y programar una práctica breve.
+Día siguiente
+La clase está cerrada, pero el concepto no tiene evidencia.
+Sugerir un ejercicio específico como Próxima Acción Natural.
+Semana siguiente
+El ejercicio fue aplicado en un proyecto.
+Actualizar evidencia, competencia e Historia Académica.
+
+19. Criterios de aceptación
+Una implementación del Core Intelligence se considera correcta cuando cumple los siguientes criterios.
+La pantalla principal siempre puede explicar el estado actual en menos de cinco segundos.
+Existe una próxima acción concreta cuando hay información suficiente.
+El usuario puede conocer por qué fue priorizada.
+Volver después de varios días ofrece recuperación y no una lista punitiva.
+Cerrar una clase genera continuidad: reflexión, hilo, tarea, repaso o cierre definitivo.
+El calendario contextualiza, pero no domina la experiencia.
+La Historia Académica conserva hitos significativos, no ruido.
+Los indicadores nunca sustituyen la explicación cualitativa.
+Las reglas principales pueden probarse con tests automatizados.
+El usuario mantiene control sobre datos y recomendaciones.
+
+20. Principio supremo
+“NEXO no organiza información: interpreta el momento en el que te encuentras y te ayuda a seguir avanzando.”
+Toda función futura deberá justificar su presencia mediante una pregunta sencilla:
+Filtro de producto
+¿Esta función ayuda a reconstruir contexto, mantener continuidad, construir conocimiento o elegir una próxima acción natural? Si no lo hace, no pertenece al núcleo de NEXO.
+
+Declaración final
+NEXO Core Intelligence debe sentirse como un mentor silencioso: observa sin invadir, ordena sin controlar, recuerda sin culpar y propone sin imponer. Su éxito no se medirá por la cantidad de pantallas, alertas o automatizaciones, sino por la capacidad de ayudar al usuario a retomar, comprender y continuar.
+NEXO · Nunca perder el hilo.

@@ -1,0 +1,37 @@
+NEXO UX Bible
+Versión 1.0 
+Diseñar cómo debe sentirse NEXO antes de decidir cómo se programa. 
+Propósito
+NEXO debe transmitir calma, claridad y continuidad. El usuario nunca debe sentir que administra una aplicación; debe sentir que está avanzando en su carrera.
+Las cinco emociones
+1. Calma. 2. Claridad. 3. Continuidad. 4. Confianza. 5. Construcción.
+Principio central
+Cada pantalla debe responder tres preguntas: • ¿Dónde estoy? • ¿Qué sigue? • ¿Estoy avanzando?
+Identidad visual
+NEXO adopta una estética inspirada en Apple: minimalismo, abundante espacio en blanco, jerarquía tipográfica impecable, detalles coloridos y sensación premium.  No busca copiar una interfaz de Apple, sino inspirarse en su filosofía de simplicidad y calidad.
+Lenguaje visual
+• Fondo principal blanco cálido. • Superficies con efecto Liquid Glass (vidrio translúcido, desenfoque suave y profundidad). • Tarjetas flotantes con sombras muy sutiles. • Bordes apenas visibles. • Mucho espacio entre elementos. • Animaciones discretas y naturales.
+Paleta
+Los colores no representan asignaturas, representan estados.  Azul Apple: información y construcción. Verde Apple: comprendido. Ámbar Apple: pendiente. Rojo suave Apple: requiere atención. Morado Apple: creatividad y proyectos. Grises Apple para toda la interfaz.
+Modo claro
+Predomina el blanco con capas translúcidas, superficies luminosas y acentos de color. Nunca saturado ni recargado.
+Modo oscuro
+Inspirado en macOS e iOS. Negros profundos (#111 aprox.), grises neutros, superficies tipo vidrio oscuro y acentos idénticos al modo claro. El contraste debe sentirse elegante, nunca agresivo.
+Liquid Glass
+El efecto de vidrio será una identidad del producto: • Desenfoque (blur) moderado. • Transparencias suaves. • Reflejos discretos. • Movimiento sutil según el contexto. • Nunca utilizar vidrio como decoración; solo cuando ayude a jerarquizar información.
+Centro de Control
+No existe un dashboard tradicional. Existe un Centro de Control. Al abrir NEXO el usuario ve únicamente lo necesario para continuar su día.
+Reglas UX
+• Nunca mostrar más información de la necesaria. • Ninguna acción importante supera tres clics. • Cada visita termina con sensación de progreso. • Nunca generar ansiedad. • Nunca dejar pantallas vacías. • Toda acción produce un resultado visible. • Toda pantalla debe respirar.
+Microinteracciones
+Las animaciones comunican progreso. Al cerrar una clase, esta pasa visualmente a la Historia Académica. Los cambios de estado deben sentirse fluidos, no instantáneos.
+Lenguaje
+NEXO habla como un compañero profesional. Ejemplos: • 'Esta clase quedó completamente cerrada.' • 'Solo queda un paso para terminar este tema.' • 'Continuemos desde donde quedaste.'
+Accesibilidad
+Todo debe funcionar igual de bien con teclado, mouse o pantalla táctil. Contrastes adecuados, tipografía legible y tamaños cómodos.
+Regla de diseño
+Si una nueva función aumenta la carga mental, debe simplificarse o descartarse.
+Inspiraciones
+Apple Human Interface Guidelines (filosfía), Apple Health, iOS y macOS (espacios y jerarquía), Linear (velocidad), Arc Browser (personalidad), GitHub (progreso), Nothing OS (minimalismo).
+Lema UX
+El usuario nunca debe sentir que está administrando una aplicación. Debe sentir que está construyendo su carrera.

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NEXO - Sistema Operativo Académico</title>
+  
+  <!-- PWA & Mobile Optimization -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#007AFF">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#page-container">Saltar al contenido</a>
+
+  <div id="app-container">
+    
+    <!-- Sidebar navigation (desktop only) -->
+    <aside id="sidebar-mount" class="app-sidebar" aria-label="Navegación principal"></aside>
+    
+    <!-- Main viewport area -->
+    <main id="main-content" aria-label="Contenido de NEXO">
+      
+      <!-- Top header mount -->
+      <div id="header-mount" role="banner"></div>
+      
+      <!-- Render active page here -->
+      <div id="page-container" tabindex="-1"></div>
+      
+      <!-- Bottom navigation (mobile only) -->
+      <nav id="bottom-nav-mount" class="bottom-nav" aria-label="Navegación principal"></nav>
+      
+    </main>
+    
+  </div>
+
+  <!-- Dynamic Toast Container -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Universal Firebase-backed access screen -->
+  <div id="auth-screen-overlay"></div>
+
+  <!-- Recovery guard + JS bootstrapper -->
+  <script src="/js/boot-guard.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

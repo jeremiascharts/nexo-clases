@@ -1,0 +1,13 @@
+.DS_Store
+.firebase/
+.firebaserc
+.code-review-graph/
+node_modules/
+tests/
+NEXO_Documentacion_Fundacional_v1/
+firebase.json
+firestore.rules
+firestore.indexes.json
+firepit-log.txt
+firestore-debug.log
+*.log
