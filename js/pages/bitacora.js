@@ -3,6 +3,7 @@
  */
 
 import { store } from '../store/store.js';
+import { escapeHtml } from '../utils/escape-html.js';
 
 export function render() {
   const state = store.getState();
@@ -16,14 +17,21 @@ export function render() {
     });
     
     const matName = state.materias.find(m => m.id === log.materiaId)?.nombre || '';
-    const matBadge = matName 
-      ? `<span class="activity-badge">${matName}</span>` 
+    const claseTitle = state.clases.find(c => c.id === log.claseId)?.title || '';
+    
+    let badgeText = matName;
+    if (claseTitle) {
+      badgeText = matName ? `${matName} · ${claseTitle}` : claseTitle;
+    }
+    
+    const matBadge = badgeText 
+      ? `<span class="activity-badge">${escapeHtml(badgeText)}</span>` 
       : '';
 
     return `
       <div class="log-row">
         <div>
-          <span class="log-title">${log.activity}</span>
+          <span class="log-title">${escapeHtml(log.activity)}</span>
           <span class="caption-meta">${formattedDate}</span>
         </div>
         ${matBadge}

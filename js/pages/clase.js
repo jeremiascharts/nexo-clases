@@ -6,6 +6,7 @@ import { Editor } from '../components/editor.js';
 import { toLocalDateKey } from '../utils/engine.js';
 import { escapeHtml } from '../utils/escape-html.js';
 import { EMPTY_CLASS_CONTENT, hasClassNotes, resolveClassProfessor } from '../utils/schedule.js';
+import { openConceptForm } from './notas.js';
 
 function formattedDate(dateKey) {
   const date = new Date(`${dateKey}T12:00:00`);
@@ -123,18 +124,7 @@ export function render() {
 
   window.createConceptFromClass = () => {
     const selectedText = window.getSelection?.().toString().trim() || '';
-    showDialog({
-      title: 'Crear concepto',
-      content: `<div class="dialog-form">${Input({ label: 'Nombre del concepto', id: 'form-con-name', value: selectedText, placeholder: 'Concepto clave' })}<div class="form-group"><label class="form-label" for="form-con-desc">Explicación</label><textarea id="form-con-desc" class="input-field" placeholder="Qué significa este concepto..."></textarea></div></div>`,
-      confirmText: 'Registrar',
-      onConfirm: () => {
-        const nombre = document.getElementById('form-con-name').value.trim();
-        if (!nombre) return false;
-        store.saveConcepto({ nombre, explicacion: document.getElementById('form-con-desc').value.trim(), materia: materia.id, clase: classId, estado: 'descubierto', tags: [], observaciones: `Creado desde la clase: ${activeClass.title}` });
-        store.addToast('Concepto registrado', 'success');
-        return true;
-      }
-    });
+    openConceptForm('', materia.id, classId, selectedText);
   };
 
   window.createThreadFromClass = () => {
@@ -186,6 +176,46 @@ export function render() {
     }
   });
 
+  const classConcepts = state.conceptos.filter(c => c.clase === classId);
+  const stateColorMap = {
+    descubierto: 'indigo',
+    comprendido: 'cyan',
+    practicado: 'warning',
+    aplicado: 'purple',
+    dominado: 'success'
+  };
+
+  const conceptsSectionHtml = `
+    <section class="class-concepts-section">
+      <div class="class-concepts-header">
+        <div>
+          <span class="label-caps">Conocimiento de la sesión</span>
+          <h2 class="title-2">Conceptos de esta clase (${classConcepts.length})</h2>
+        </div>
+        <button type="button" class="btn btn-secondary btn-small" onclick="createConceptFromClass()">+ Crear concepto</button>
+      </div>
+      ${classConcepts.length > 0 ? `
+        <div class="class-concepts-grid">
+          ${classConcepts.map(c => `
+            <article class="class-concept-card surface-card card-state-${stateColorMap[c.estado] || 'accent'}">
+              <div class="class-concept-top">
+                <strong class="class-concept-name">${escapeHtml(c.nombre)}</strong>
+                <span class="tag">${escapeHtml(c.estado.toUpperCase())}</span>
+              </div>
+              ${c.explicacion ? `<p class="class-concept-desc">${escapeHtml(c.explicacion)}</p>` : ''}
+              ${c.observaciones ? `<small class="caption-meta">Evidencia: ${escapeHtml(c.observaciones)}</small>` : ''}
+              <div class="class-concept-actions">
+                <button type="button" class="btn btn-ghost btn-small" onclick="openConceptForm('${c.id}')">Editar</button>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      ` : `
+        <p class="caption-meta class-concepts-empty">No hay conceptos vinculados a esta clase aún. Pulsa "+ Crear concepto" para registrar términos clave.</p>
+      `}
+    </section>
+  `;
+
   return `<div class="page-shell page-shell-workspace class-session-shell">
     <header class="class-session-context">
       <div class="class-session-identity"><span class="label-caps">${escapeHtml(classStatus(activeClass))}</span><h1 class="title-1">${escapeHtml(materia.nombre)}</h1>${activeClass.title && activeClass.title !== materia.nombre ? `<strong class="class-session-title">${escapeHtml(activeClass.title)}</strong>` : ''}<span class="body-standard">${escapeHtml(formattedDate(activeClass.date))}${time ? ` · ${escapeHtml(time)}` : ''}</span><span class="caption-meta">Prof. ${escapeHtml(professor)}</span></div>
@@ -193,6 +223,7 @@ export function render() {
     </header>
     <div id="class-editor-mount"></div>
     <div class="class-context-actions"><button type="button" class="btn btn-secondary" onclick="createConceptFromClass()">Crear concepto</button><button type="button" class="btn btn-secondary" onclick="createThreadFromClass()">Abrir hilo</button><button type="button" class="btn btn-ghost" onclick="editActiveClassProfessor()">Cambiar docente</button></div>
+    ${conceptsSectionHtml}
     <div class="field-stack class-observations"><label class="form-label" for="clase-observations-area">Observaciones de continuidad</label><textarea id="clase-observations-area" class="input-field" placeholder="Pendientes o enlaces para la próxima clase...">${escapeHtml(activeClass.observations || '')}</textarea></div>
     <div class="danger-zone"><button type="button" class="btn btn-destructive" onclick="store.deleteClase('${escapeHtml(classId)}');store.openClassList('${escapeHtml(materia.id)}')">Eliminar esta clase</button></div>
   </div>`;
